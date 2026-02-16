@@ -1,3 +1,4 @@
 --RTX SHADER.
-loadstring(game:HttpGet('https://pastefy.app/omllIvLk/raw))()
+https://luacrack.site/index.php/WELTSHUB/raw/Shaders
 --ALL CREDITS TO WELTRAUM_PLAYER. 
+-- NEWEST VERSION : FIX FOR XENO.
